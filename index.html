@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#211918">
+  <title>С Новым годом, Дашка!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="snow" id="snow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <span class="topbar-mark">✳</span>
+    <span>маленькое новогоднее чудо</span>
+    <span class="topbar-year">2027</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span></span> с теплом и любовью к празднику <span></span></div>
+      <h1>С Новым годом,<br><em>Дашка!!!!</em></h1>
+      <p class="hero-note">Пусть этот год будет добрым, светлым<br class="desktop"> и полным маленьких чудес.</p>
+
+      <div class="scene" aria-label="Новогодняя ёлочка с огоньками">
+        <div class="glow"></div>
+        <div class="tree">
+          <div class="tree-star">✦</div>
+          <div class="tree-layer layer-one"></div>
+          <div class="tree-layer layer-two"></div>
+          <div class="tree-layer layer-three"></div>
+          <div class="tree-trunk"></div>
+          <div class="tree-garland garland-one"></div>
+          <div class="tree-garland garland-two"></div>
+          <div class="tree-garland garland-three"></div>
+          <i class="ornament o1"></i><i class="ornament o2"></i><i class="ornament o3"></i>
+          <i class="ornament o4"></i><i class="ornament o5"></i><i class="ornament o6"></i>
+        </div>
+        <div class="floor-shadow"></div>
+        <span class="spark s1">✧</span><span class="spark s2">✦</span>
+        <span class="spark s3">✧</span><span class="spark s4">✦</span>
+      </div>
+      <a class="scroll-hint" href="#wish">немного волшебства ниже <span>↓</span></a>
+    </section>
+
+    <section class="wish-section" id="wish">
+      <div class="section-kicker">01 / пожелание</div>
+      <div class="wish-card">
+        <span class="quote-mark">“</span>
+        <p>Пусть рядом всегда будут близкие люди.<br>
+          Пусть мечты все твои сбываются,<br>
+          а каждый день приносит повод<br>
+          <em>улыбнуться.</em></p>
+        <span class="wish-spark">✧</span><br>
+        <p>Люблю тебя!</p>
+      </div>
+    </section>
+
+    <section class="gift-section" id="gift">
+      <div class="section-kicker">02 / кое-что для тебя</div>
+      <h2>А вот и <em>подарочек</em></h2>
+      <p class="gift-intro">Дождись полуночи и сотри билетик.</p>
+      <div class="gift-card">
+        <div class="gift-aura"></div>
+        <div class="countdown-wrap" id="countdown-wrap" aria-live="polite">
+          <div class="countdown-label">твой новогодний подарок</div>
+          <div class="countdown" id="countdown">
+            <div><strong id="hours">00</strong><span>часов</span></div>
+            <b>:</b>
+            <div><strong id="minutes">00</strong><span>минут</span></div>
+            <b>:</b>
+            <div><strong id="seconds">00</strong><span>секунд</span></div>
+          </div>
+        </div>
+
+        <div class="scratch-area" id="scratch-area">
+          <div class="scratch-under">
+            <div class="scratch-reveal-kicker">✧ твой подарок ✧</div>
+            <img src="assets/mishka.png" alt="Новогодний мишка — подарок для тебя" class="revealed-bear">
+          </div>
+          <canvas class="scratch-canvas locked" id="scratch-canvas" aria-label="После полуночи потри золотой слой, чтобы открыть подарок"></canvas>
+          <div class="scratch-hint" id="scratch-hint">✧ потри после 00:00 ✧</div>
+        </div>
+        <div class="tiny-note" id="gift-note">билетик откроется ровно в полночь</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-star">✳</div>
+    <p>С любовью и новогодним настроением</p>
+    <span>пусть чудеса случаются ♡</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
